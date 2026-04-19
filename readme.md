@@ -14,7 +14,7 @@ A ideia foi implementar um loop de jogo completo em poucas horas (aproximadament
 * Gerenciamento de cena
 * Organização de scripts
 
-O projeto serve como base para um projeto futuro mais estruturado e que irá utilizar diversas tecnologias diferentes incluindo unity e C#.
+O projeto serve como base para um projeto futuro mais estruturado e que irá utilizar diversas tecnologias diferentes incluindo Unity e C#.
 
 ---
 
